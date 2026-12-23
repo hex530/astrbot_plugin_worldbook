@@ -1,0 +1,14 @@
+{
+  "enabled": {
+    "description": "总开关",
+    "type": "bool",
+    "default": true,
+    "hint": "关闭后不再向模型注入任何世界书内容（面板仍可正常管理条目）"
+  },
+  "debug_log": {
+    "description": "调试日志",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后每次注入会向 AstrBot 日志输出命中条目与统计"
+  }
+}

@@ -1,0 +1,22 @@
+name: astrbot_plugin_worldbook
+display_name: 世界书 · WorldBook
+author: 夕小柠
+desc: 世界书：关键词触发注入 + 常驻注入 + Token 预算 + 递归触发 + 冷却/概率 + 生效范围（所有对话/指定会话/指定用户）+ 上下文查看，带 WUI 管理面板，支持 SillyTavern 世界书导入
+version: v1.2.0
+repo: "https://github.com/hex530/astrbot_plugin_worldbook"
+help: |
+  世界书插件：根据聊天内容自动把设定注入给模型。
+
+  - 关键词条目：聊天内容（含最近上下文）命中关键词时注入
+  - 常驻条目：每次请求都固定注入
+  - 进阶玩法：优先级排序、Token 预算、冷却、概率触发、递归触发、注入位置自选
+  - 生效范围：所有对话 / 仅指定会话 / 仅指定用户，私人设定不会套到别人身上
+  - 上下文查看：能看到每次实际喂给模型的完整内容和 token 估算，可翻阅、可清空
+
+  WUI 面板：AstrBot 面板 → 插件 → 世界书
+  或直接访问 /api/v1/plugins/extensions/astrbot_plugin_worldbook/router
+  功能：条目增删改查、启用开关、测试匹配（含 token 预估）、导入导出、上下文查看
+
+pages:
+  - name: router
+    title: 世界书 · WorldBook

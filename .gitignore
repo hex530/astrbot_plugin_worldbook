@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+env/
+
+*.bak
+*.bak-*
+
+data/
+plugin_data/
+cache/
+worldbook.json
+captures.json
